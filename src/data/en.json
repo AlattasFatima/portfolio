@@ -1,0 +1,14 @@
+{
+  "name": "Fatima Alattas",
+  "role": "Web Developer",
+  "switchLang": "العربية",
+  "toLight": "Switch to Light Mode",
+  "toDark": "Switch to Dark Mode",
+  "nav": {
+  "about": "About",
+  "skills": "Skills",
+  "projects": "Projects",
+  "experience": "Experience",
+  "contact": "Contact"
+}
+}

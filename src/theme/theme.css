@@ -1,0 +1,47 @@
+:root {
+  --page: #fbf9fc;
+  --surface: #ffffff;
+  --beige: #f5ede3;
+  --ink: #2b2833;
+  --muted: #6e6a7a;
+  --line: #ebe5ef;
+  --pink: #f4a8c4;
+  --blue: #a9c8f0;
+  --green: #a8dcc0;
+  --on-accent: #2b2833;
+  --gradient: linear-gradient(135deg, var(--pink), var(--blue), var(--green));
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --page: #1c1a26;
+  --surface: #262335;
+  --beige: #332e3d;
+  --ink: #f3eff8;
+  --muted: #b0aabf;
+  --line: #3a3649;
+  --pink: #f0a0bf;
+  --blue: #8fb4e8;
+  --green: #8fd1ae;
+  --on-accent: #1c1a26;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-beige: var(--beige);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-pink: var(--pink);
+  --color-blue: var(--blue);
+  --color-green: var(--green);
+  --color-on-accent: var(--on-accent);
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
