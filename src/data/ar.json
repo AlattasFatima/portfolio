@@ -1,14 +1,22 @@
 {
-  "name": "فاطمة العطّاس",
+  "name": "فاطمه العطّاس",
   "role": "مطورة ويب",
   "switchLang": "English",
   "toLight": "إلى الوضع الفاتح",
   "toDark": "إلى الوضع الداكن",
+  
   "nav": {
   "about": "نبذة",
   "skills": "المهارات",
   "projects": "المشاريع",
   "experience": "الخبرات",
   "contact": "تواصل"
-}
+  },
+
+  "hero": {
+  "greeting": "مرحبًا، أنا",
+  "tagline": "أبني مواقع حديثة ومتجاوبة وسهلة الاستخدام باستخدام React وTailwind.",
+  "viewProjects": "شاهد مشاريعي",
+  "contactMe": "تواصل معي"
+  }
 }

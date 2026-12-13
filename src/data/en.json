@@ -4,11 +4,18 @@
   "switchLang": "العربية",
   "toLight": "Switch to Light Mode",
   "toDark": "Switch to Dark Mode",
+  
   "nav": {
   "about": "About",
   "skills": "Skills",
   "projects": "Projects",
   "experience": "Experience",
   "contact": "Contact"
+  },
+  "hero": {
+  "greeting": "Hi, I'm",
+  "tagline": "I build modern, responsive and easy-to-use websites with React and Tailwind.",
+  "viewProjects": "View my projects",
+  "contactMe": "Contact me"
 }
 }
