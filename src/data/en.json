@@ -4,18 +4,31 @@
   "switchLang": "العربية",
   "toLight": "Switch to Light Mode",
   "toDark": "Switch to Dark Mode",
-  
+
   "nav": {
-  "about": "About",
-  "skills": "Skills",
-  "projects": "Projects",
-  "experience": "Experience",
-  "contact": "Contact"
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact"
   },
   "hero": {
-  "greeting": "Hi, I'm",
-  "tagline": "I build modern, responsive and easy-to-use websites with React and Tailwind.",
-  "viewProjects": "View my projects",
-  "contactMe": "Contact me"
-}
+    "greeting": "Hi, I'm",
+    "tagline": "I build modern, responsive and easy-to-use websites with React and Tailwind.",
+    "viewProjects": "View my projects",
+    "contactMe": "Contact me"
+  },
+
+  "about": {
+    "title": "About me",
+    "text": "I'm a web developer focused on React and Tailwind who enjoys building modern, responsive and easy-to-use apps. I graduated in Information Systems from Umm Al-Qura University and trained as a Frontend Developer at MidEnd Tech.",
+    "facts": [
+      { "label": "City", "value": "Makkah" },
+      {
+        "label": "Education",
+        "value": "Information Systems, Umm Al-Qura University"
+      },
+      { "label": "Languages", "value": "Arabic, English, Turkish" }
+    ]
+  }
 }
